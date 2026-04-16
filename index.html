@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishi JK | Gaming Portfolio</title>
+    <meta name="description" content="Portfolio of Rishi JK, an ECE student and gaming enthusiast specializing in GPU technologies, VLSI design, and C programming.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Particle Overlay -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">RISHI JK</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>RISHI JK</h1>
+        <div class="typing-container">
+            <span id="typing-text"></span>
+        </div>
+        <br>
+        <a href="#projects" class="btn btn-filled">View My Work</a>
+    </header>
+
+    <!-- About Me -->
+    <section id="about" class="reveal">
+        <h2 class="section-title">About Me</h2>
+        <div class="card">
+            <p>I am an ECE student with a gamer's mindset. My passion lies at the intersection of high-performance hardware and next-gen gaming technologies. I thrive on understanding the intricate architecture of CPUs and GPUs and how they power the digital worlds we explore.</p>
+        </div>
+    </section>
+
+    <!-- Field of Interest -->
+    <section id="interests" class="reveal">
+        <h2 class="section-title">Field of Interest</h2>
+        <div class="card">
+            <ul>
+                <li>🎮 <span>Gaming Technologies</span></li>
+                <li>⚡ <span>NVIDIA DLSS (Deep Learning Super Sampling)</span></li>
+                <li>🚀 <span>Frame Generation Technologies</span></li>
+                <li>🧠 <span>GPU Performance Optimization</span></li>
+                <li>💻 <span>VLSI Design & Hardware Systems</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="reveal">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>Programming</h3>
+                <ul>
+                    <li><i class="fas fa-code"></i> C Programming (Advanced)</li>
+                    <li><i class="fas fa-brain"></i> Problem Solving & Logic</li>
+                    <li><i class="fas fa-terminal"></i> Embedded Systems Basics</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Hardware & Design</h3>
+                <ul>
+                    <li><i class="fas fa-microchip"></i> VLSI Design Foundations</li>
+                    <li><i class="fas fa-memory"></i> CPU & GPU Architecture</li>
+                    <li><i class="fas fa-bolt"></i> Digital Electronics</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3>🎮 Mini Game in C</h3>
+                <p>A logic-based console game built with efficient memory management and optimized game loops in C.</p>
+            </div>
+            <div class="card">
+                <h3>🌐 Next-Gen Portfolio</h3>
+                <p>This interactive gaming-themed portfolio showcasing high-end web aesthetics and interactivity.</p>
+                <br>
+                <button class="btn" onclick="openModal()">Launch Project</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+        <h2 class="section-title">Contact</h2>
+        <div class="card">
+            <p>Looking to collaborate or chat about the latest GPU tech? Drop me an email!</p>
+            <br>
+            <a href="mailto:jrktech1970@gmail.com" class="btn"><i class="fas fa-envelope"></i> jrktech1970@gmail.com</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Rishi JK | Built with Passion for Performance</p>
+    </footer>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <i class="fas fa-rocket" style="font-size: 3rem; color: var(--primary-neon); margin-bottom: 1.5rem;"></i>
+            <h3>Live Project Preview</h3>
+            <p style="margin: 1rem 0;">Explore the live environment of my latest development work.</p>
+            <a href="https://rishi-pi-three.vercel.app/" target="_blank" class="btn btn-filled">Open Terminal</a>
+        </div>
+    </div>
+
+    <!-- AI Chat Widget -->
+    <div id="chat-widget">
+        <div id="chat-trigger">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div id="chat-box">
+            <h4 style="color: var(--primary-neon); margin-bottom: 0.5rem;">Rishi's AI Assistant</h4>
+            <p style="font-size: 0.9rem; color: var(--text-dim);">Hi! I'm here to answer questions about Rishi's projects and skills. What would you like to know?</p>
+            <br>
+            <button class="btn" style="padding: 0.4rem 1rem; font-size: 0.8rem;" onclick="toggleChat()">Close</button>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="click-sound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+
+    <!-- Particles.js Library -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
